@@ -1,4 +1,4 @@
-Page is Work In Progress
+Work In Progress - Applies only to MASTER/Next Version 1.4.4
 
 # Devices
 
