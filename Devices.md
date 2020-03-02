@@ -35,9 +35,9 @@ Uses [community-sdk](https://github.com/Emotiv/community-sdk) for integration.
 
 **Steps**
 
-* Copy headers from [here](https://github.com/Emotiv/community-sdk/tree/master/include) and [here](https://github.com/Emotiv/community-sdk/tree/master/include/Legacy%20header%20files) to [here](https://github.com/neuromore/studio/tree/master/deps/include/emotiv)
-* Copy win-x86 libs from [here](https://github.com/Emotiv/community-sdk/tree/master/lib/win32) to [here](https://github.com/neuromore/studio/tree/master/deps/prebuilt/win/x86)
-* Copy win-x64 libs from [here](https://github.com/Emotiv/community-sdk/tree/master/lib/win64) to [here](https://github.com/neuromore/studio/tree/master/deps/prebuilt/win/x64)
+* Copy *.h from [here](https://github.com/Emotiv/community-sdk/tree/master/include) and [here](https://github.com/Emotiv/community-sdk/tree/master/include/Legacy%20header%20files) to [here](https://github.com/neuromore/studio/tree/master/deps/include/emotiv)
+* Copy *.lib from [here](https://github.com/Emotiv/community-sdk/tree/master/lib/win32) and *.dll from [here](https://github.com/Emotiv/community-sdk/tree/master/bin/win32) to [here](https://github.com/neuromore/studio/tree/master/deps/prebuilt/win/x86) 
+* Copy *.lib from [here](https://github.com/Emotiv/community-sdk/tree/master/lib/win64) and *.dll from [here](https://github.com/Emotiv/community-sdk/tree/master/bin/win64) to [here](https://github.com/neuromore/studio/tree/master/deps/prebuilt/win/x64)
 * Enable `INCLUDE_DEVICE_EMOTIV` in [Config.h](https://github.com/neuromore/studio/blob/master/src/Engine/Config.h) of Engine
 * Build Studio
 
