@@ -1,34 +1,48 @@
-Work In Progress
+Page is Work In Progress
 
 # Devices
 
 About device support in neuromore Studio
 
-## Overviews
+## Overview
 
-### EEG
+### Electroencephalography (EEG)
 
-| Vendor        | Device          | Model | Windows | Linux | OSX | Notes |
-| ------------- | --------------- | ----- | ------- | ----- | --- | ----- |
-| Emotiv        | EPOC            | 1.0   | ?       | ?     | ?   |       |
-| Emotiv        | Insight         | 1.0   | ?       | ?     | ?   |       |
-| Interaxon     | Muse            |       | ?       | ?     | ?   |       |
-| Mitsar        | EEG             | 201   | ?       | ?     | ?   |       |
-| NeuroSky      | MindWave Mobile | MW003 | ?       | ?     | ?   |       |
+| Vendor        | Device          | Model | OOB | SDK | Windows | Linux | OSX | Notes |
+| ------------- | --------------- | ----- | --- | --- | ------- | ----- | --- | ----- |
+| Emotiv        | EPOC            | 1.0   | No  | Yes | Yes     | No    | WIP | See details |
+| Emotiv        | Insight         | 1.0   | No  | Yes | Yes     | No    | WIP | See details |
+| Interaxon     | Muse            |       | No  | ?   | ?       | ?     | ?   |       |
+| Mitsar        | EEG             | 201   | Yes | ?   | ?       | ?     | ?   |       |
+| NeuroSky      | MindWave Mobile | MW003 | No  | Yes | ?       | ?     | ?   |       |
 
-### Heart Rate Monitors (HRM)
+### Heart Rate Monitoring (HRM)
 
 All Bluetooth LE based heart rate monitors should work.
 The following ones have been tested explicitly:
 
-| Vendor        | Device       | Windows      | Linux | OSX | Notes |
-| ------------- | ------------ | ------------ | ----- | --- | ----- |
-| Polar         | H7           | Yes          | Yes   | Yes | Must be paired on Windows      |
+| Vendor        | Device       | OOB | Windows      | Linux | OSX | Notes |
+| ------------- | ------------ | --- | ------------ | ----- | --- | ----- |
+| Polar         | H7           | Yes | Yes          | Yes   | Yes | Must be paired on Windows      |
 |  | | | |
 |  | | | |
 
 ## Details
 
-### Emotiv EPOC
+### Emotiv EPOC/Insight
 
-...
+Uses [community-sdk](https://github.com/Emotiv/community-sdk) for integration.
+
+**Steps**
+
+* Copy headers from [here](https://github.com/Emotiv/community-sdk/tree/master/include) and [here](https://github.com/Emotiv/community-sdk/tree/master/include/Legacy%20header%20files) to [here](https://github.com/neuromore/studio/tree/master/deps/include/emotiv)
+* Copy win-x86 libs from [here](https://github.com/Emotiv/community-sdk/tree/master/lib/win32) to [here](https://github.com/neuromore/studio/tree/master/deps/prebuilt/win/x86)
+* Copy win-x64 libs from [here](https://github.com/Emotiv/community-sdk/tree/master/lib/win64) to [here](https://github.com/neuromore/studio/tree/master/deps/prebuilt/win/x64)
+* Enable `INCLUDE_DEVICE_EMOTIV` in [Config.h](https://github.com/neuromore/studio/blob/master/src/Engine/Config.h) of Engine
+* Build Studio
+
+### NeuroSkye MindWave Mobile
+
+**Download SDK**
+* [Windows Developer Tools 3.2](https://store.neurosky.com/products/pc-developer-tools)
+* [Mac Developer Tools 3.3](https://store.neurosky.com/products/mac-developer-tools)
