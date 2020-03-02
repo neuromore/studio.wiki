@@ -16,6 +16,9 @@ About device support in neuromore Studio
 | Mitsar        | EEG             | 201   | Yes | ?   | ?       | ?     | ?   |       |
 | NeuroSky      | MindWave Mobile | MW003 | No  | Yes | ?       | ?     | ?   |       |
 
+* OOB: Out-Of-Box (works directly with our github release versions)
+* SDK: Vendor provides a (proprietary) SDK that is required at compile-/runtime
+
 ### Heart Rate Monitoring (HRM)
 
 All Bluetooth LE based heart rate monitors should work.
