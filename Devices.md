@@ -44,7 +44,7 @@ Uses [community-sdk](https://github.com/Emotiv/community-sdk) for integration.
 * Enable `INCLUDE_DEVICE_EMOTIV` in [Config.h](https://github.com/neuromore/studio/blob/master/src/Engine/Config.h) of Engine
 * Build Studio
 
-### NeuroSkye MindWave Mobile
+### NeuroSky MindWave Mobile
 
 **Download SDK**
 * [Windows Developer Tools 3.2](https://store.neurosky.com/products/pc-developer-tools)
