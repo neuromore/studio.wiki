@@ -4,7 +4,7 @@ Page is Work In Progress
 
 About device support in neuromore Studio
 
-## Overview
+## 1) Overview
 
 ### Electroencephalography (EEG)
 
@@ -27,7 +27,7 @@ The following ones have been tested explicitly:
 |  | | | |
 |  | | | |
 
-## Details
+## 2) Device Details
 
 ### Emotiv EPOC/Insight
 
@@ -46,3 +46,16 @@ Uses [community-sdk](https://github.com/Emotiv/community-sdk) for integration.
 **Download SDK**
 * [Windows Developer Tools 3.2](https://store.neurosky.com/products/pc-developer-tools)
 * [Mac Developer Tools 3.3](https://store.neurosky.com/products/mac-developer-tools)
+
+## 3) Device Settings in Studio
+
+neuromore Studio comes with its own __Device Settings__ which can be accessed using the menu bar entry `Edit`->`Settings`
+
+Verify that:
+
+* Your real/desired device is enabled here
+* The __Test Devices__ entry is disabled (not required, but recommended)
+
+Screenshot:
+
+[[/img/studio_settings_devices.png|Settings Devices]]
