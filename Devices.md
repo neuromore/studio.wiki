@@ -15,6 +15,7 @@ About device support in neuromore Studio
 | Interaxon     | Muse            |       | No  | ?   | ?       | ?     | ?   |       |
 | Mitsar        | EEG             | 201   | Yes | ?   | ?       | ?     | ?   |       |
 | NeuroSky      | MindWave Mobile | MW003 | No  | Yes | Yes     | No    | WIP | See details |
+| SenseLabs     | VERSUS          | ?     | Yes | No  | Yes     | Yes   | Yes | See details
 
 * OOB: Out-Of-Box (works directly with our github release versions)
 * SDK: Vendor provides a (proprietary) SDK that is required at compile-/runtime
@@ -57,6 +58,11 @@ Uses [community-sdk](https://github.com/Emotiv/community-sdk) for integration.
 * Copy __thinkgear64.lib__ and __thinkgear64.dll__ from SDK to [here](https://github.com/neuromore/studio/tree/master/deps/prebuilt/win/x64)
 * Enable `INCLUDE_DEVICE_NEUROSKY_MINDWAVE` in [Config.h](https://github.com/neuromore/studio/blob/master/src/Engine/Config.h) of Engine
 * Build
+
+### SenseLabs VERSUS
+
+* No SDK or any further steps needed
+* Our implementation directly uses the serial port (bluetooth) of the device.
 
 ## 3) Device Settings in Studio
 
