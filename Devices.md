@@ -14,7 +14,7 @@ About device support in neuromore Studio
 | Emotiv        | Insight         | 1.0   | No  | Yes | Yes     | No    | WIP | See details |
 | Interaxon     | Muse            |       | No  | ?   | ?       | ?     | ?   |       |
 | Mitsar        | EEG             | 201   | Yes | ?   | ?       | ?     | ?   |       |
-| NeuroSky      | MindWave Mobile | MW003 | No  | Yes | Yes     | ?     | WIP | See details |
+| NeuroSky      | MindWave Mobile | MW003 | No  | Yes | Yes     | No    | WIP | See details |
 
 * OOB: Out-Of-Box (works directly with our github release versions)
 * SDK: Vendor provides a (proprietary) SDK that is required at compile-/runtime
