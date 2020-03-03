@@ -8,16 +8,16 @@ About device support in neuromore Studio
 
 ### Electroencephalography (EEG)
 
-| Vendor        | Device          | Model | OOB | SDK | Win10 | Linux | OSX |
-| ------------- | --------------- | ----- | --- | --- | ----- | ----- | --- |
-| ABM           |                 |       | No  | Yes | Yes   | No    | No  |
-| Emotiv        | EPOC            | 1.0   | No  | Yes | Yes   | No    | WIP |
-| Emotiv        | Insight         | 1.0   | No  | Yes | Yes   | No    | WIP |
-| Interaxon     | Muse            |       | No  | ?   | ?     | ?     | ?   |
-| Mitsar        | EEG             | 201   | Yes | ?   | ?     | ?     | ?   |
-| NeuroSky      | MindWave Mobile | MW003 | No  | Yes | Yes   | No    | WIP |
-| OpenBCI       | Cyton (+Daisy)  | V3-32 | Yes | No  | Yes   | Yes   | Yes |
-| SenseLabs     | VERSUS          | ?     | Yes | No  | Yes   | Yes   | Yes |
+| Vendor        | Device          | Model    | OOB | SDK | Win10 | Linux | OSX |
+| ------------- | --------------- | -------- | --- | --- | ----- | ----- | --- |
+| ABM           | B-Alert         | X10, X24 | No  | Yes | Yes   | No    | No  |
+| Emotiv        | EPOC            | 1.0      | No  | Yes | Yes   | No    | WIP |
+| Emotiv        | Insight         | 1.0      | No  | Yes | Yes   | No    | WIP |
+| Interaxon     | Muse            |          | No  | ?   | ?     | ?     | ?   |
+| Mitsar        | EEG             | 201      | Yes | ?   | ?     | ?     | ?   |
+| NeuroSky      | MindWave Mobile | MW003    | No  | Yes | Yes   | No    | WIP |
+| OpenBCI       | Cyton (+Daisy)  | V3-32    | Yes | No  | Yes   | Yes   | Yes |
+| SenseLabs     | VERSUS          | ?        | Yes | No  | Yes   | Yes   | Yes |
 
 * OOB: Out-Of-Box (works directly with our github release versions)
 * SDK: Vendor provides a (proprietary) SDK that is required at compile-/runtime
