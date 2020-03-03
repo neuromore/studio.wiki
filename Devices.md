@@ -52,13 +52,18 @@ Uses [community-sdk](https://github.com/Emotiv/community-sdk) for integration.
 
 ## 3) Device Settings in Studio
 
-neuromore Studio comes with its own __Device Settings__ which can be accessed using the menu bar entry `Edit`->`Settings`
-
-Verify that:
-
-* Your real/desired device is enabled here
-* The __Test Devices__ entry is disabled (not required, but recommended)
-
-Screenshot:
+Can be accessed using the menu bar entry `Edit`->`Settings`
 
 [[/img/studio_settings_devices.png|Settings Devices]]
+
+Check:
+
+* Your real/desired device is enabled here
+* The test device is disabled if you got a real EEG (not required, but recommended)
+
+Others:
+
+* By default devices are not discovered automatically (see `Automatic Device Search` setting).
+* Manual scan is initiated by clicking the loupe icon in the Devices widget.
+
+[[/img/studio_devices_loupe.png|Devices Scan Icon]]
