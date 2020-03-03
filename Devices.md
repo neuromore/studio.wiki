@@ -14,7 +14,7 @@ About device support in neuromore Studio
 | Emotiv        | Insight         | 1.0   | No  | Yes | Yes     | No    | WIP | See details |
 | Interaxon     | Muse            |       | No  | ?   | ?       | ?     | ?   |       |
 | Mitsar        | EEG             | 201   | Yes | ?   | ?       | ?     | ?   |       |
-| NeuroSky      | MindWave Mobile | MW003 | No  | Yes | ?       | ?     | ?   |       |
+| NeuroSky      | MindWave Mobile | MW003 | No  | Yes | Yes     | ?     | WIP | See details |
 
 * OOB: Out-Of-Box (works directly with our github release versions)
 * SDK: Vendor provides a (proprietary) SDK that is required at compile-/runtime
@@ -42,13 +42,21 @@ Uses [community-sdk](https://github.com/Emotiv/community-sdk) for integration.
 * Copy *.lib from [here](https://github.com/Emotiv/community-sdk/tree/master/lib/win32) and *.dll from [here](https://github.com/Emotiv/community-sdk/tree/master/bin/win32) to [here](https://github.com/neuromore/studio/tree/master/deps/prebuilt/win/x86) 
 * Copy *.lib from [here](https://github.com/Emotiv/community-sdk/tree/master/lib/win64) and *.dll from [here](https://github.com/Emotiv/community-sdk/tree/master/bin/win64) to [here](https://github.com/neuromore/studio/tree/master/deps/prebuilt/win/x64)
 * Enable `INCLUDE_DEVICE_EMOTIV` in [Config.h](https://github.com/neuromore/studio/blob/master/src/Engine/Config.h) of Engine
-* Build Studio
+* Build
 
 ### NeuroSky MindWave Mobile
 
-**Download SDK**
+**SDK**
 * [Windows Developer Tools 3.2](https://store.neurosky.com/products/pc-developer-tools)
 * [Mac Developer Tools 3.3](https://store.neurosky.com/products/mac-developer-tools)
+
+**Steps**
+* Download SDK(s)
+* Copy __thinkgear.h__ from SDK to [here](https://github.com/neuromore/studio/tree/master/deps/include/neurosky)
+* Copy __thinkgear.lib__ and __thinkgear.dll__ from SDK to [here](https://github.com/neuromore/studio/tree/master/deps/prebuilt/win/x86)
+* Copy __thinkgear64.lib__ and __thinkgear64.dll__ from SDK to [here](https://github.com/neuromore/studio/tree/master/deps/prebuilt/win/x64)
+* Enable `INCLUDE_DEVICE_NEUROSKY_MINDWAVE` in [Config.h](https://github.com/neuromore/studio/blob/master/src/Engine/Config.h) of Engine
+* Build
 
 ## 3) Device Settings in Studio
 
