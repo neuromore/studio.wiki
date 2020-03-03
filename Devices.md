@@ -8,14 +8,14 @@ About device support in neuromore Studio
 
 ### Electroencephalography (EEG)
 
-| Vendor        | Device          | Model | OOB | SDK | Windows | Linux | OSX | Notes |
-| ------------- | --------------- | ----- | --- | --- | ------- | ----- | --- | ----- |
-| Emotiv        | EPOC            | 1.0   | No  | Yes | Yes     | No    | WIP | See details |
-| Emotiv        | Insight         | 1.0   | No  | Yes | Yes     | No    | WIP | See details |
-| Interaxon     | Muse            |       | No  | ?   | ?       | ?     | ?   |       |
-| Mitsar        | EEG             | 201   | Yes | ?   | ?       | ?     | ?   |       |
-| NeuroSky      | MindWave Mobile | MW003 | No  | Yes | Yes     | No    | WIP | See details |
-| SenseLabs     | VERSUS          | ?     | Yes | No  | Yes     | Yes   | Yes | See details
+| Vendor        | Device          | Model | OOB | SDK | Win10 | Linux | OSX | Notes |
+| ------------- | --------------- | ----- | --- | --- | ----- | ----- | --- | ----- |
+| Emotiv        | EPOC            | 1.0   | No  | Yes | Yes   | No    | WIP | See details |
+| Emotiv        | Insight         | 1.0   | No  | Yes | Yes   | No    | WIP | See details |
+| Interaxon     | Muse            |       | No  | ?   | ?     | ?     | ?   |       |
+| Mitsar        | EEG             | 201   | Yes | ?   | ?     | ?     | ?   |       |
+| NeuroSky      | MindWave Mobile | MW003 | No  | Yes | Yes   | No    | WIP | See details |
+| SenseLabs     | VERSUS          | ?     | Yes | No  | Yes   | Yes   | Yes | See details
 
 * OOB: Out-Of-Box (works directly with our github release versions)
 * SDK: Vendor provides a (proprietary) SDK that is required at compile-/runtime
@@ -25,9 +25,9 @@ About device support in neuromore Studio
 All Bluetooth LE based heart rate monitors should work.
 The following ones have been tested explicitly:
 
-| Vendor        | Device       | OOB | Windows      | Linux | OSX | Notes |
-| ------------- | ------------ | --- | ------------ | ----- | --- | ----- |
-| Polar         | H7           | Yes | Yes          | Yes   | Yes | Must be paired on Windows      |
+| Vendor        | Device       | OOB | Win10 | Linux | OSX | Notes |
+| ------------- | ------------ | --- | ----- | ----- | --- | ----- |
+| Polar         | H7           | Yes | Yes   | Yes   | Yes | Must be paired on Windows      |
 |  | | | |
 |  | | | |
 
