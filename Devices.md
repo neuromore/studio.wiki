@@ -35,7 +35,7 @@ The following ones have been tested explicitly:
 
 ## 2) Device Details
 
-### Advanced Brain Monitoring (ABM)
+### ABM B-Alert X10/X24
 
 * Requires proprietary SDK
 * Ours includes WIN-X86 only
