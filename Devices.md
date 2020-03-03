@@ -10,6 +10,7 @@ About device support in neuromore Studio
 
 | Vendor        | Device          | Model | OOB | SDK | Win10 | Linux | OSX |
 | ------------- | --------------- | ----- | --- | --- | ----- | ----- | --- |
+| ABM           |                 |       | No  | Yes | Yes   | No    | No  |
 | Emotiv        | EPOC            | 1.0   | No  | Yes | Yes   | No    | WIP |
 | Emotiv        | Insight         | 1.0   | No  | Yes | Yes   | No    | WIP |
 | Interaxon     | Muse            |       | No  | ?   | ?     | ?     | ?   |
@@ -34,9 +35,21 @@ The following ones have been tested explicitly:
 
 ## 2) Device Details
 
+### Advanced Brain Monitoring (ABM)
+
+* Requires proprietary SDK
+* Ours includes WIN-X86 only
+* No Download link
+
+**Steps**
+* Copy *.h from SDK to [here](https://github.com/neuromore/studio/tree/master/deps/include/ABM)
+* Copy ABM*.lib and ABM*.dll from SDK to [here](https://github.com/neuromore/studio/tree/master/deps/prebuilt/win/x86)
+* Enable `INCLUDE_DEVICE_ADVANCEDBRAINMONITORING` in [Config.h](https://github.com/neuromore/studio/blob/master/src/Engine/Config.h) of Engine
+* Build (x86)
+
 ### Emotiv EPOC/Insight
 
-Uses [community-sdk](https://github.com/Emotiv/community-sdk) for integration.
+Uses public, but proprietary [community-sdk](https://github.com/Emotiv/community-sdk) for integration.
 
 **Steps**
 
