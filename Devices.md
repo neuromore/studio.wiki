@@ -95,3 +95,8 @@ Others:
 * Manual scan is initiated by clicking the loupe icon in the Devices widget.
 
 [[/img/studio_devices_loupe.png|Devices Scan Icon]]
+
+## 4) OSC Streaming / Unsupported Devices
+
+* Any device can be integrated if its SDK supports OSC streaming
+* Use the `OSC Input` node and send data to its configured OSC address.
