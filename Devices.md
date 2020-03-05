@@ -92,6 +92,10 @@ _Note: These links are from Google's [cache](https://sites.google.com/a/interaxo
 * Win10: Will automatically start the __muse-io.exe__ in subfolder __Muse__
 * OSX/Linux: Will show a dialog and ask you to manually locate and start __muse-io__ from the SDK
 
+### Mitsar EEG 201
+
+TODO
+
 ### NeuroSky MindWave Mobile
 
 **SDK**
