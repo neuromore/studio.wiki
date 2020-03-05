@@ -11,6 +11,7 @@ About device support in neuromore Studio
 | Vendor        | Device          | Model    | OOB | SDK | Win10 | Linux | OSX |
 | ------------- | --------------- | -------- | --- | --- | ----- | ----- | --- |
 | ABM           | B-Alert         | X10, X24 | No  | Yes | Yes   | No    | No  |
+| Brainquiry    | PET             | 4.0      | No  | Yes | Yes   | No    | No  |
 | Emotiv        | EPOC            | 1.0      | No  | Yes | Yes   | No    | WIP |
 | Emotiv        | Insight         | 1.0      | No  | Yes | Yes   | No    | WIP |
 | Interaxon     | Muse            |          | No  | ?   | ?     | ?     | ?   |
@@ -45,7 +46,19 @@ The following ones have been tested explicitly:
 * Copy *.h from SDK to [here](https://github.com/neuromore/studio/tree/master/deps/include/ABM)
 * Copy ABM*.lib and ABM*.dll from SDK to [here](https://github.com/neuromore/studio/tree/master/deps/prebuilt/win/x86)
 * Enable `INCLUDE_DEVICE_ADVANCEDBRAINMONITORING` in [Config.h](https://github.com/neuromore/studio/blob/master/src/Engine/Config.h) of Engine
-* Build (x86)
+* Build (Windows x86 only)
+
+### Brainquiry PET 4.0
+
+* Requires proprietary SDK
+* Ours includes WIN-X86 only
+* No Download link
+
+**Steps**
+* Copy __BQPetDLL.h__ from SDK to [here](https://github.com/neuromore/studio/tree/master/deps/include/brainquiry)
+* Copy __BQPetDLL.lib__ and __BQPetDLL.dll__ from SDK to [here](https://github.com/neuromore/studio/tree/master/deps/prebuilt/win/x86)
+* Enable `INCLUDE_DEVICE_BRAINQUIRY` in [Config.h](https://github.com/neuromore/studio/blob/master/src/Engine/Config.h) of Engine
+* Build (Windows x86 only)
 
 ### Emotiv EPOC/Insight
 
