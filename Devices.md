@@ -76,7 +76,7 @@ Uses public, but proprietary [community-sdk](https://github.com/Emotiv/community
 
 **SDK v3.4.1**
 
-_Note: These links are from Google's [cache](https://sites.google.com/a/interaxon.ca/muse-developer-site/download). Unfortunately, the vendor took the old SDK sites offline, see [here](https://choosemuse.com/development/)._
+_Note: These links are from Google's [cache](https://sites.google.com/a/interaxon.ca/muse-developer-site/download). Vendor took the old SDK sites offline, see [here](https://choosemuse.com/development/)._
 
 * [Windows](http://storage.googleapis.com/ix_downloads/musesdk-3.4.1/musesdk-3.4.1-windows-installer.exe)
 * [OSX](http://storage.googleapis.com/ix_downloads/musesdk-3.4.1/musesdk-3.4.1-osx-installer.app.zip)
