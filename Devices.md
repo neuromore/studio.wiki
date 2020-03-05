@@ -8,19 +8,19 @@ About device support in neuromore Studio
 
 ### Electroencephalography (EEG)
 
-| Vendor        | Device          | Model    | OOB | SDK | Win10 | Linux | OSX |
-| ------------- | --------------- | -------- | --- | --- | ----- | ----- | --- |
-| ABM           | B-Alert         | X10, X24 | No  | Yes | Yes   | No    | No  |
-| Brainquiry    | PET             | 4.0      | No  | Yes | Yes   | No    | No  |
-| Emotiv        | EPOC            | 1.0      | No  | Yes | Yes   | No    | WIP |
-| Emotiv        | Insight         | 1.0      | No  | Yes | Yes   | No    | WIP |
-| Interaxon     | Muse            |          | No  | ?   | ?     | ?     | ?   |
-| Mitsar        | EEG             | 201      | Yes | ?   | ?     | ?     | ?   |
-| NeuroSky      | MindWave Mobile | MW003    | No  | Yes | Yes   | No    | WIP |
-| OpenBCI       | Cyton (+Daisy)  | V3-32    | Yes | No  | Yes   | Yes   | Yes |
-| SenseLabs     | VERSUS          | ?        | Yes | No  | Yes   | Yes   | Yes |
+| Vendor        | Device          | Model    | OOB | SDK | Win10   | Linux | OSX |
+| ------------- | --------------- | -------- | --- | --- | ------- | ----- | --- |
+| ABM           | B-Alert         | X10, X24 | No  | Yes | Yes (x86) | No    | No  |
+| Brainquiry    | PET             | 4.0      | No  | Yes | Yes (x86) | No    | No  |
+| Emotiv        | EPOC            | 1.0      | No  | Yes | Yes     | No    | WIP |
+| Emotiv        | Insight         | 1.0      | No  | Yes | Yes     | No    | WIP |
+| Interaxon     | Muse            | 2016     | Yes | Yes | Yes     | Yes   | Yes |
+| Mitsar        | EEG             | 201      | Yes | Yes | ?       | ?     | ?   |
+| NeuroSky      | MindWave Mobile | MW003    | No  | Yes | Yes     | No    | WIP |
+| OpenBCI       | Cyton (+Daisy)  | V3-32    | Yes | No  | Yes     | Yes   | Yes |
+| SenseLabs     | VERSUS          | ?        | Yes | No  | Yes     | Yes   | Yes |
 
-* OOB: Out-Of-Box (works directly with our github release versions)
+* OOB: No self-compile needed. Works with our github release versions.
 * SDK: Vendor provides a (proprietary) SDK that is required at compile-/runtime
 
 ### Heart Rate Monitoring (HRM)
@@ -71,6 +71,23 @@ Uses public, but proprietary [community-sdk](https://github.com/Emotiv/community
 * Copy *.lib from [here](https://github.com/Emotiv/community-sdk/tree/master/lib/win64) and *.dll from [here](https://github.com/Emotiv/community-sdk/tree/master/bin/win64) to [here](https://github.com/neuromore/studio/tree/master/deps/prebuilt/win/x64)
 * Enable `INCLUDE_DEVICE_EMOTIV` in [Config.h](https://github.com/neuromore/studio/blob/master/src/Engine/Config.h) of Engine
 * Build
+
+### Interaxon Muse 2016
+
+**SDK v3.4.1**
+
+_Note: These links are from Google's [cache](https://sites.google.com/a/interaxon.ca/muse-developer-site/download). Unfortunately, the vendor took the old SDK sites offline, see [here](https://choosemuse.com/development/)._
+
+* [Windows](http://storage.googleapis.com/ix_downloads/musesdk-3.4.1/musesdk-3.4.1-windows-installer.exe)
+* [OSX](http://storage.googleapis.com/ix_downloads/musesdk-3.4.1/musesdk-3.4.1-osx-installer.app.zip)
+* [Linux](http://storage.googleapis.com/ix_downloads/musesdk-3.4.1/musesdk-3.4.1-linux-installer.run)
+
+**Steps**
+* Download and install the SDK(s)
+* Win10: Copy the __Muse__ folder (not just its contents) from the installed location (usually in  _%PROGRAMFILES(X86)%_) to the location of the neuromore Studio executable. Then restart Studio.
+* Start __muse-io__ from the `Tools` menu bar entry
+
+[[/img/studio_muse_start_io_entry.png|Muse IO entry in menu bar]]
 
 ### NeuroSky MindWave Mobile
 
