@@ -84,10 +84,13 @@ _Note: These links are from Google's [cache](https://sites.google.com/a/interaxo
 
 **Steps**
 * Download and install the SDK(s)
-* Win10: Copy the __Muse__ folder (not just its contents) from the installed location (usually in  _%PROGRAMFILES(X86)%_) to the location of the neuromore Studio executable. Then restart Studio.
-* Start __muse-io__ from the `Tools` menu bar entry
-
+* Win10: Copy the __Muse__ folder (not just its contents) from the installed location `%PROGRAMFILES(X86)%` to the folder of the neuromore Studio executable.
+* Start Studio and run __muse-io__ from the `Tools` menu bar entry
+ 
 [[/img/studio_muse_start_io_entry.png|Muse IO entry in menu bar]]
+
+* Win10: Will automatically start the __muse-io.exe__ in subfolder __Muse__
+* OSX/Linux: Will show a dialog and ask you to manually locate and start __muse-io__ from the SDK
 
 ### NeuroSky MindWave Mobile
 
