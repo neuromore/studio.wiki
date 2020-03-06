@@ -15,7 +15,7 @@ About device support in neuromore Studio
 | Emotiv        | EPOC            | 1.0      | No  | Yes | Yes     | No    | WIP |
 | Emotiv        | Insight         | 1.0      | No  | Yes | Yes     | No    | WIP |
 | Interaxon     | Muse            | 2016     | Yes | Yes | Yes     | Yes   | Yes |
-| Mitsar        | EEG             | 201      | Yes | Yes | ?       | ?     | ?   |
+| Mitsar        | EEG             | 201      | Yes | Yes | Yes     | ?     | ?   |
 | NeuroSky      | MindWave Mobile | MW003    | No  | Yes | Yes     | No    | WIP |
 | OpenBCI       | Cyton (+Daisy)  | V3-32    | Yes | No  | Yes     | Yes   | Yes |
 | SenseLabs     | VERSUS          | ?        | Yes | No  | Yes     | Yes   | Yes |
@@ -84,7 +84,7 @@ _Note: These links are from Google's [cache](https://sites.google.com/a/interaxo
 
 **Steps**
 * Download and install the SDK(s)
-* Win10: Copy the __Muse__ folder (not just its contents) from the installed location `%PROGRAMFILES(X86)%` to the folder of the neuromore Studio executable.
+* Win10: Copy the __Muse__ folder from the installed location `%PROGRAMFILES(X86)%` to the folder of the Studio executable.
 * Start Studio and run __muse-io__ from the `Tools` menu bar entry
  
 [[/img/studio_muse_start_io_entry.png|Muse IO entry in menu bar]]
@@ -95,7 +95,15 @@ _Note: These links are from Google's [cache](https://sites.google.com/a/interaxo
 
 ### Mitsar EEG 201
 
-TODO
+* Requires proprietary SDK
+* Requires __MitsarConnector.exe__ from SDK to stream to Studio using OSC
+* No Download link
+
+**Steps**
+* Download SDK
+* Copy SDK folder __Mitsar__ (__MitsarConnector.exe__ must be inside) to the location of the Studio executable.
+* The __MitsarConnector.exe__ is started automatically (if present) by triggering a device search in Studio 
+* No compiling required. `INCLUDE_DEVICE_MITSAR` is enabled by default.
 
 ### NeuroSky MindWave Mobile
 
@@ -138,3 +146,7 @@ Others:
 
 * Any device can be integrated if its SDK supports OSC streaming
 * Use the `OSC Input` node and send data to its configured OSC address.
+
+## 5) Additional References
+
+* [Documentation for Biosensors/Devices before OpenSource](https://doc.neuromore.com/?cat=0&page=2) 
