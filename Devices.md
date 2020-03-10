@@ -1,8 +1,6 @@
-Work In Progress - Applies only to MASTER/Next Version 1.4.4
-
 # Devices
 
-About device support in neuromore Studio
+About device support in neuromore Studio 1.4.4 and later
 
 ## 1) Overview
 
