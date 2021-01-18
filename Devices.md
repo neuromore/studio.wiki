@@ -12,7 +12,7 @@ About device support in neuromore Studio 1.4.4 and later
 | Brainquiry    | PET             | 4.0      | No  | Yes | Yes (x86) | No    | No  |
 | Emotiv        | EPOC            | 1.0      | No  | Yes | Yes     | No    | WIP |
 | Emotiv        | Insight         | 1.0      | No  | Yes | Yes     | No    | WIP |
-| Interaxon     | Muse            | 2016     | Yes | Yes | Yes     | Yes   | Yes |
+| Interaxon     | Muse            | 2014     | Yes | Yes | Yes     | Yes   | Yes |
 | Mitsar        | EEG             | 201      | Yes | Yes | Yes     | ?     | ?   |
 | NeuroSky      | MindWave Mobile | MW003    | No  | Yes | Yes     | No    | WIP |
 | OpenBCI       | Cyton (+Daisy)  | V3-32    | Yes | No  | Yes     | Yes   | Yes |
@@ -70,7 +70,7 @@ Uses public, but proprietary [community-sdk](https://github.com/Emotiv/community
 * Enable `INCLUDE_DEVICE_EMOTIV` in [Config.h](https://github.com/neuromore/studio/blob/master/src/Engine/Config.h) of Engine
 * Build
 
-### Interaxon Muse 2016
+### Interaxon Muse 2014
 
 **SDK v3.4.1**
 
