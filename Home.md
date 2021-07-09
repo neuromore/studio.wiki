@@ -1,7 +1,7 @@
 # Welcome to the neuromore Studio wiki!
 
 
-## Getting started on a mac
+## Getting started on a mac (using OpenBCI Cyton as an example)
 1. Download the **dmg** from the releases page above.
 2. Drag the neuromore studio app to the applications folder 
 <img src="https://user-images.githubusercontent.com/760216/125139678-d1532b80-e0c5-11eb-88db-02308ed3cfea.jpg">
