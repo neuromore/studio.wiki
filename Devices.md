@@ -6,32 +6,45 @@ About device support in neuromore Studio 1.4.4 and later
 
 ### Electroencephalography (EEG)
 
-| Vendor        | Device          | Model    | OOB | SDK | Win10   | Linux | OSX |
-| ------------- | --------------- | -------- | --- | --- | ------- | ----- | --- |
-| ABM           | B-Alert         | X10, X24 | No  | Yes | Yes (x86) | No    | No  |
-| Brainquiry    | PET             | 4.0      | No  | Yes | Yes (x86) | No    | No  |
-| Emotiv        | EPOC            | 1.0      | No  | Yes | Yes     | No    | WIP |
-| Emotiv        | Insight         | 1.0      | No  | Yes | Yes     | No    | WIP |
-| Interaxon     | Muse            | 2014     | Yes | Yes | Yes     | Yes   | Yes |
-| Mitsar        | EEG             | 201      | Yes | Yes | Yes     | ?     | ?   |
-| NeuroSky      | MindWave Mobile | MW003    | No  | Yes | Yes     | No    | WIP |
-| OpenBCI       | Cyton (+Daisy)  | V3-32    | Yes | No  | Yes     | Yes   | Yes |
-| SenseLabs     | VERSUS          | ?        | Yes | No  | Yes     | Yes   | Yes |
+| Vendor      | Device                 | Model    | OOB | SDK | Win10     | Linux | MacOS | Brainflow |
+| ----------- | ---------------------- | -------- | --- | --- | --------- | ----- | ----- | --------- |
+| ABM         | B-Alert                | X10, X24 | No  | Yes | Yes (x86) | No    | No    | No        |
+| ANT Neuro   | eego amplifiers        | ---      | Yes | No  | Yes       | No    | No    | Both      |
+| Brainbit    | Brainbit EEG           | ---      | Yes | No  | Yes       | No    | Yes   | Yes       |
+| Brainmaster | Discovery              | 20       | Yes | Yes | Yes (x86) | No    | No    | No        |
+| Brainquiry  | PET                    | 4.0      | No  | Yes | Yes (x86) | No    | No    | No        |
+| Callibri    | EEG                    | ---      | Yes | No  | Yes       | No    | Yes   | Yes       |
+| G.TEC       | Unicorn                | ---      | Yes | No  | Yes       | Yes   | No    | Yes       |
+| Emotiv      | EPOC                   | 1.0      | No  | Yes | Yes       | No    | WIP   | No        |
+| Emotiv      | Insight                | 1.0      | No  | Yes | Yes       | No    | WIP   | No        |
+| FreeEEG32   | ---                    | ---      | Yes | No  | Yes       | Yes   | Yes   | Yes       |
+| Interaxon   | Muse                   | 2014     | Yes | Yes | Yes       | Yes   | Yes   | Both      |
+| Mitsar      | EEG                    | 201      | Yes | Yes | Yes       | ?     | ?     | No        |
+| NeuroSky    | MindWave Mobile        | MW003    | No  | Yes | Yes       | No    | WIP   | No        |
+| Neurosity   | Notion, Notion2, Crown | 1, 2     | Yes | No  | Yes       | Yes   | Yes   | Both      |
+| OpenBCI     | Cyton (+Daisy)         | V3-32    | Yes | No  | Yes       | Yes   | Yes   | Both      |
+| SenseLabs   | VERSUS                 | ---      | Yes | No  | Yes       | Yes   | Yes   | No        |
 
-* OOB: No self-compile needed. Works with our github release versions.
-* SDK: Vendor provides a (proprietary) SDK that is required at compile-/runtime
+- OOB (out of box): No self-compile needed. Works with our github release versions.
+- SDK: Vendor provides a (proprietary) SDK that is required at compile-/runtime
+- Brainflow: Works through the Brainflow node in neuromore Studio. All Brainflow devices are listed at the bottom under the Brainflow section
 
 ### Heart Rate Monitoring (HRM)
 
 All Bluetooth LE based heart rate monitors should work.
 The following ones have been tested explicitly:
 
-| Vendor        | Device       | OOB | Win10 | Linux | OSX | Notes |
-| ------------- | ------------ | --- | ----- | ----- | --- | ----- |
-| Polar         | H7           | Yes | Yes   | Yes   | Yes | Must be paired on Windows      |
-|  | | | |
-|  | | | |
+| Vendor   | Device | OOB | Win10 | Linux | MacOS | Brainflow | Notes                     |
+| -------- | ------ | --- | ----- | ----- | ----- | --------- | ------------------------- |
+| Callibri | ECG    | Yes | Yes   | No    | Yes   | Yes       |                           |
+| Polar    | H7     | Yes | Yes   | Yes   | Yes   | No        | Must be paired on Windows |
 
+### Electromyography (EMG)
+
+| Vendor   | Device             | OOB | Win10 | Linux | MacOS | Brainflow |
+| -------- | ------------------ | --- | ----- | ----- | ----- | --------- |
+| Callibri | EMG                | Yes | Yes   | No    | Yes   | Yes       |
+| Oymotion | gForce, gForce Pro | Yes | Yes   | No    | No    | Yes       |
 ## 2) Device Details
 
 ### ABM B-Alert X10/X24
@@ -46,6 +59,12 @@ The following ones have been tested explicitly:
 * Enable `INCLUDE_DEVICE_ADVANCEDBRAINMONITORING` in [Config.h](https://github.com/neuromore/studio/blob/master/src/Engine/Config.h) of Engine
 * Build (Windows x86 only)
 
+### ANT Neuro
+
+- Platforms: Windows
+
+The amplifiers of ANT Neuro can be used out of the box on Windows machines. Just make sure that ANT devices are enabled in the Settings in neuromore Studio and you're ready to go.
+
 ### Brainquiry PET 4.0
 
 * Requires proprietary SDK
@@ -58,17 +77,26 @@ The following ones have been tested explicitly:
 * Enable `INCLUDE_DEVICE_BRAINQUIRY` in [Config.h](https://github.com/neuromore/studio/blob/master/src/Engine/Config.h) of Engine
 * Build (Windows x86 only)
 
-### Emotiv EPOC/Insight
+### Brainmaster
 
-Uses public, but proprietary [community-sdk](https://github.com/Emotiv/community-sdk) for integration.
+- Platforms: Windows (x86)
+- Devices: Discovery 20
 
 **Steps**
+To use the Brainmaster Discovery 20 you first need to contact Brainmaster to get the .dll library file called bmrcm.dll which you will need to copy into the folder where the Studio.exe resides.
+Once you have done that you can start Studio (x86) and can start streaming EEG. To also read impedance values at runtime go to Settings>Devices and set the serial number and device password. Then you will be able to test the impedance in the "Devices" window.
 
-* Copy *.h from [here](https://github.com/Emotiv/community-sdk/tree/master/include) and [here](https://github.com/Emotiv/community-sdk/tree/master/include/Legacy%20header%20files) to [here](https://github.com/neuromore/studio/tree/master/deps/include/emotiv)
-* Copy *.lib from [here](https://github.com/Emotiv/community-sdk/tree/master/lib/win32) and *.dll from [here](https://github.com/Emotiv/community-sdk/tree/master/bin/win32) to [here](https://github.com/neuromore/studio/tree/master/deps/prebuilt/win/x86) 
-* Copy *.lib from [here](https://github.com/Emotiv/community-sdk/tree/master/lib/win64) and *.dll from [here](https://github.com/Emotiv/community-sdk/tree/master/bin/win64) to [here](https://github.com/neuromore/studio/tree/master/deps/prebuilt/win/x64)
-* Enable `INCLUDE_DEVICE_EMOTIV` in [Config.h](https://github.com/neuromore/studio/blob/master/src/Engine/Config.h) of Engine
-* Build
+
+### Emotiv EPOC/Insight
+
+Uses public, but proprietary [community-sdk](https://github.com/pandark/emotiv-community-sdk) for integration.
+
+**Steps**
+- Copy \*.h from [here](https://github.com/pandark/emotiv-community-sdk/tree/master/include) and [here](https://github.com/pandark/emotiv-community-sdk/tree/master/include/Legacy%20header%20files) to [here](https://github.com/neuromore/studio/tree/master/deps/include/emotiv)
+- Copy _.lib from [here](hhttps://github.com/pandark/emotiv-community-sdk/tree/master/lib/win32) and _.dll from [here](https://github.com/pandark/emotiv-community-sdk/tree/master/bin/win32) to [here](https://github.com/neuromore/studio/tree/master/deps/prebuilt/win/x86)
+- Copy _.lib from [here](https://github.com/pandark/emotiv-community-sdk/tree/master/lib/win64) and _.dll from [here](https://github.com/pandark/emotiv-community-sdk/tree/master/bin/win64) to [here](https://github.com/neuromore/studio/tree/master/deps/prebuilt/win/x64)
+- Enable `INCLUDE_DEVICE_EMOTIV` in [Config.h](https://github.com/neuromore/studio/blob/master/src/Engine/Config.h) of Engine
+- Build
 
 ### Interaxon Muse 2014
 
@@ -116,6 +144,32 @@ _Note: These links are from Google's [cache](https://sites.google.com/a/interaxo
 * Copy __thinkgear64.lib__ and __thinkgear64.dll__ from SDK to [here](https://github.com/neuromore/studio/tree/master/deps/prebuilt/win/x64)
 * Enable `INCLUDE_DEVICE_NEUROSKY_MINDWAVE` in [Config.h](https://github.com/neuromore/studio/blob/master/src/Engine/Config.h) of Engine
 * Build
+
+### Neurosity
+
+- Platforms: Windows, MacOS, Linux
+- Devices: Notion, Notion2 (Crown coming soon)
+
+To use Neurosity devices with neuromore Studio, you'll have to prepare a few steps:
+
+#### Enabling OSC in the Neurosity developer console
+You'll have to enable OSC support in the Neurosity developer console.
+
+1. In case you don't have a Neurosity dev account yet, follow [this short guide](https://support.neurosity.co/hc/en-us/articles/360036196792-Create-account-with-Neurosity) to set up your account.
+2. Go to your device settings in to the [developer console](https://console.neurosity.co/settings) and enable OSC.
+   ![Neurosity OSC](../neuromoreStudio/Images/Biosensors/Neurosity_Enable_OSC.png)
+
+#### Connecting your Neurosity device in neuromore Studio
+
+1. Go to the Network Settings (go to _Edit>Settings>Network_ (Windows) or _NMStudio>Settings>Network_ (MacOS)) and set the Input UDP port to 9000. This is necessary as the Notion devices stream their data through OSC to the Studio.
+
+2. Make sure the device is on the same WIFI network as your computer.
+3. Start the device, go to the "Devices" window and click on the search icon (if it is not automatically recognized)
+4. Find the device ID in the "Devices" window in neuromore Studio.
+   ![Neurosity Device ID](../neuromoreStudio/Images/Biosensors/Neurosity_Device_ID.png)
+5. Set the "Device Number" of the Neurosity node in the classifer to the device ID incremented by 1 (e.g. if the device ID is 33285 set it to 33286 in the classifier).
+   Note: at the moment we still experience a drift when streaming from Neurosity devices which means that the signal might not be consistently streamed. We are working on a fix for that at the moment with the Neurosity team.
+
 
 ### SenseLabs VERSUS
 
